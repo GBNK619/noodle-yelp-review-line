@@ -36,3 +36,7 @@ The program itself is deliberately plain: fixed copy, a gate check (UTF-8,
 one line, not only white space, exact expected length), a write to
 `MAKEFUN_OUTPUT_DIR/entry.txt`, and a read-back comparison so a silent write
 problem fails loudly instead of entering the wrong text.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 182 characters, one line, within the 1-199 gate.
